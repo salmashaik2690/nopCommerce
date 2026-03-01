@@ -1,0 +1,78 @@
+2026-03-01 11:12:29 INFO  nopCommerce - ***************Launching Chrome browser*****************
+2026-03-01 11:12:31 INFO  nopCommerce - ***************Launching Chrome browser*****************
+2026-03-01 11:12:33 INFO  nopCommerce - ***************Launching Chrome browser*****************
+2026-03-01 11:16:16 INFO  stepDefinitions.Steps - ***************Launching Chrome browser*****************
+2026-03-01 11:16:16 INFO  stepDefinitions.Steps - ***************Launching URL*****************
+2026-03-01 11:16:16 INFO  stepDefinitions.Steps - ***************Providing login credentials*****************
+2026-03-01 11:16:18 INFO  stepDefinitions.Steps - ***************clicking login*****************
+2026-03-01 11:16:29 INFO  stepDefinitions.Steps - ***************Adding new customer*****************
+2026-03-01 11:16:47 INFO  stepDefinitions.Steps - ***************saving customer data*****************
+2026-03-01 11:16:55 INFO  stepDefinitions.Steps - ***************Launching Chrome browser*****************
+2026-03-01 11:16:55 INFO  stepDefinitions.Steps - ***************Launching URL*****************
+2026-03-01 11:16:55 INFO  stepDefinitions.Steps - ***************Providing login credentials*****************
+2026-03-01 11:16:56 INFO  stepDefinitions.Steps - ***************clicking login*****************
+2026-03-01 11:17:09 INFO  stepDefinitions.Steps - ***************searching customer by email*****************
+2026-03-01 11:17:22 INFO  stepDefinitions.Steps - ***************Launching Chrome browser*****************
+2026-03-01 11:17:22 INFO  stepDefinitions.Steps - ***************Launching URL*****************
+2026-03-01 11:17:22 INFO  stepDefinitions.Steps - ***************Providing login credentials*****************
+2026-03-01 11:17:23 INFO  stepDefinitions.Steps - ***************clicking login*****************
+2026-03-01 11:17:46 INFO  stepDefinitions.Steps - ***************searching customer by name*****************
+2026-03-01 11:55:27 INFO  stepDefinitions.Steps - ***************Reading config properties*****************
+2026-03-01 11:55:30 INFO  stepDefinitions.Steps - ***************Launching Chrome browser*****************
+2026-03-01 11:55:30 INFO  stepDefinitions.Steps - ***************Launching URL*****************
+2026-03-01 11:55:30 INFO  stepDefinitions.Steps - ***************Providing login credentials*****************
+2026-03-01 11:55:31 INFO  stepDefinitions.Steps - ***************clicking login*****************
+2026-03-01 11:55:43 INFO  stepDefinitions.Steps - ***************Adding new customer*****************
+2026-03-01 11:56:02 INFO  stepDefinitions.Steps - ***************saving customer data*****************
+2026-03-01 11:56:05 INFO  stepDefinitions.Steps - ***************Reading config properties*****************
+2026-03-01 11:56:06 INFO  stepDefinitions.Steps - ***************Launching Chrome browser*****************
+2026-03-01 11:56:06 INFO  stepDefinitions.Steps - ***************Launching URL*****************
+2026-03-01 11:56:07 INFO  stepDefinitions.Steps - ***************Providing login credentials*****************
+2026-03-01 11:56:07 INFO  stepDefinitions.Steps - ***************clicking login*****************
+2026-03-01 11:56:17 INFO  stepDefinitions.Steps - ***************searching customer by email*****************
+2026-03-01 11:56:22 INFO  stepDefinitions.Steps - ***************Reading config properties*****************
+2026-03-01 11:56:23 INFO  stepDefinitions.Steps - ***************Launching Chrome browser*****************
+2026-03-01 11:56:23 INFO  stepDefinitions.Steps - ***************Launching URL*****************
+2026-03-01 11:56:23 INFO  stepDefinitions.Steps - ***************Providing login credentials*****************
+2026-03-01 11:56:24 INFO  stepDefinitions.Steps - ***************clicking login*****************
+2026-03-01 11:56:33 INFO  stepDefinitions.Steps - ***************searching customer by name*****************
+2026-03-01 11:58:27 INFO  stepDefinitions.Steps - ***************Reading config properties*****************
+2026-03-01 11:58:29 INFO  stepDefinitions.Steps - ***************Launching Chrome browser*****************
+2026-03-01 11:58:29 INFO  stepDefinitions.Steps - ***************Launching URL*****************
+2026-03-01 11:58:30 INFO  stepDefinitions.Steps - ***************Providing login credentials*****************
+2026-03-01 11:58:31 INFO  stepDefinitions.Steps - ***************clicking login*****************
+2026-03-01 11:58:43 INFO  stepDefinitions.Steps - ***************Adding new customer*****************
+2026-03-01 11:59:01 INFO  stepDefinitions.Steps - ***************saving customer data*****************
+2026-03-01 11:59:06 INFO  stepDefinitions.Steps - ***************Reading config properties*****************
+2026-03-01 11:59:07 INFO  stepDefinitions.Steps - ***************Launching Chrome browser*****************
+2026-03-01 11:59:07 INFO  stepDefinitions.Steps - ***************Launching URL*****************
+2026-03-01 11:59:08 INFO  stepDefinitions.Steps - ***************Providing login credentials*****************
+2026-03-01 11:59:08 INFO  stepDefinitions.Steps - ***************clicking login*****************
+2026-03-01 11:59:17 INFO  stepDefinitions.Steps - ***************searching customer by email*****************
+2026-03-01 11:59:21 INFO  stepDefinitions.Steps - ***************Reading config properties*****************
+2026-03-01 11:59:22 INFO  stepDefinitions.Steps - ***************Launching Chrome browser*****************
+2026-03-01 11:59:22 INFO  stepDefinitions.Steps - ***************Launching URL*****************
+2026-03-01 11:59:23 INFO  stepDefinitions.Steps - ***************Providing login credentials*****************
+2026-03-01 11:59:23 INFO  stepDefinitions.Steps - ***************clicking login*****************
+2026-03-01 11:59:32 INFO  stepDefinitions.Steps - ***************searching customer by name*****************
+2026-03-01 12:11:37 INFO  stepDefinitions.Steps - ***************Reading config properties*****************
+2026-03-01 12:11:40 INFO  stepDefinitions.Steps - ***************Launching Chrome browser*****************
+2026-03-01 12:11:40 INFO  stepDefinitions.Steps - ***************Launching URL*****************
+2026-03-01 12:11:41 INFO  stepDefinitions.Steps - ***************Providing login credentials*****************
+2026-03-01 12:11:41 INFO  stepDefinitions.Steps - ***************clicking login*****************
+2026-03-01 12:11:52 INFO  stepDefinitions.Steps - ***************Adding new customer*****************
+2026-03-01 12:12:11 INFO  stepDefinitions.Steps - ***************saving customer data*****************
+2026-03-01 12:32:39 INFO  stepDefinitions.Steps - ***************Reading config properties*****************
+2026-03-01 12:32:42 INFO  stepDefinitions.Steps - ***************Launching Chrome browser*****************
+2026-03-01 12:32:42 INFO  stepDefinitions.Steps - ***************Launching URL*****************
+2026-03-01 12:32:43 INFO  stepDefinitions.Steps - ***************Providing login credentials*****************
+2026-03-01 12:32:43 INFO  stepDefinitions.Steps - ***************clicking login*****************
+2026-03-01 12:32:53 INFO  stepDefinitions.Steps - ***************Adding new customer*****************
+2026-03-01 12:33:11 INFO  stepDefinitions.Steps - ***************saving customer data*****************
+2026-03-01 12:38:06 INFO  stepDefinitions.Steps - ***************Reading config properties*****************
+2026-03-01 12:38:09 INFO  stepDefinitions.Steps - ***************Launching Chrome browser*****************
+2026-03-01 12:38:09 INFO  stepDefinitions.Steps - ***************Launching URL*****************
+2026-03-01 12:38:10 INFO  stepDefinitions.Steps - ***************Providing login credentials*****************
+2026-03-01 12:38:11 INFO  stepDefinitions.Steps - ***************clicking login*****************
+2026-03-01 12:38:24 INFO  stepDefinitions.Steps - ***************Adding new customer*****************
+2026-03-01 12:38:42 INFO  stepDefinitions.Steps - ***************saving customer data*****************
